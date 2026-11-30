@@ -14,4 +14,4 @@
 ##### O elemento que recebe a formatação é o span. O seletor vai verificar se o input está marcado e aplica logo em seguida a formatação ao span.
 
 ### 5. Por que o aviso continua azul mesmo se uma regra `.recado` com outra cor for movida para o final?
-#### O aviso continua azul porque o seletor #aviso possui maior especificidade que .recado
+#### O aviso continua azul porque o seletor #aviso possui maior especificidade que .recado.
