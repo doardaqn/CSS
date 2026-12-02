@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+
+body{
+    background-color: rgb(255, 255, 250);
+}
+
+.aviso h2{
+    font-family: 'Oswald';
+    line-height: 0;
+    color: rgb(224, 85, 132);
+    text-align: center;
+}
+.aviso p{
+    display: block;
+    text-align: center;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    text-shadow: 1px 2px 3px #ffffff94;
+}
+
+
+.oswald-uniquifier {
+  font-family: "Oswald", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300px;
+  font-style: normal                                                                                                                                                                                                                                                                                                                  ;
+}
+
