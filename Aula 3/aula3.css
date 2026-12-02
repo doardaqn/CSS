@@ -9,6 +9,10 @@ body{
     line-height: 0;
     color: rgb(224, 85, 132);
     text-align: center;
+    text-decoration-line: underline;
+    text-decoration-color: #ff000094;
+    text-decoration-thickness: .08em;
+    text-decoration-style: dotted;
 }
 .aviso p{
     display: block;
@@ -16,6 +20,10 @@ body{
     letter-spacing: 0.2em;
     text-transform: uppercase;
     text-shadow: 1px 2px 3px #ffffff94;
+    width: 200px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 
@@ -23,6 +31,6 @@ body{
   font-family: "Oswald", sans-serif;
   font-optical-sizing: auto;
   font-weight: 300px;
-  font-style: normal                                                                                                                                                                                                                                                                                                                  ;
+  font-style: normal;
 }
 
