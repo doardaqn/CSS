@@ -15,3 +15,5 @@
 
 ### 5. Por que o aviso continua azul mesmo se uma regra `.recado` com outra cor for movida para o final?
 #### O aviso continua azul porque o seletor #aviso possui maior especificidade que .recado.
+
+https://gist.github.com/joseolinda/96e1364a972975af4e011621179ae881
